@@ -14,7 +14,7 @@ target_day = date(2026, 12, 5)
 days_left = (target_day - today).days
 
 print("===================================")
-print("      MY INTRODUCTION CARD")
+print("      MY PYTHON CARD")
 print("===================================")
 print(f"Name: {name}")
 print(f"About me: {about_me}")
